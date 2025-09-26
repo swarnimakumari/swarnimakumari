@@ -35,6 +35,6 @@ I am a passionate **developer** who loves building interactive and meaningful ap
 
 🌐 Portfolio: *Coming soon*
 
-💼 LinkedIn: [https://www.linkedin.com/in/maurya-aanchal/](https://www.linkedin.com/in/swarnima-kumari-864496318/]
+💼 LinkedIn: [https://www.linkedin.com/in/swarnima-kumari-864496318/]
 
 📧 Email: [swarnimasujata@gmail.com]
