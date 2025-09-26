@@ -12,9 +12,13 @@ I am a passionate **developer** who loves building interactive and meaningful ap
 
 
 ## 🛠 Tech Stack
+
 **Languages**: Java, JavaScript, HTML, CSS
+
 **Frameworks & Libraries**: React.js, Node.js ,Tailwind CSS
+
 **Tools**: Git, GitHub, VS Code, npm
+
 **Interests**: UI/UX design, Data Visualization, Dashboards
 
 ## More About Me
